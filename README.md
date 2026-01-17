@@ -35,4 +35,4 @@ Install requirements:
 ---
 
 ## Author
-Tjas-cyber101
+Tejas-cyber101
